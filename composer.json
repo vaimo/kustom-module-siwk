@@ -4,6 +4,7 @@
     "type": "magento2-module",
     "license": "Apache-2.0",
     "version": "1.0.15",
+    "abandoned": "kustom/module-siwk",
     "require": {
         "firebase/php-jwt": "^6.9.0||^7.0",
         "vaimo/kustom-module-base": "11.0.*",
